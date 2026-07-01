@@ -1,5 +1,0 @@
-<<<<<<< HEAD
-Hello from Master Branch
-=======
-Hello from main Branch
->>>>>>> main
