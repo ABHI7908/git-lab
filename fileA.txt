@@ -1,1 +1,2 @@
 fileA
+this line is adde dfrom feature-1
